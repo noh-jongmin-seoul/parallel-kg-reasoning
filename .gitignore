@@ -13,8 +13,9 @@ data/
 # 수업 실습 코드 (공개 여부 확인 전까지 제외)
 reference_code/
 
-# 연구계획서 및 문서
+# 연구계획서 및 Resource 문서
 research_plan/
+resource/
 
 # 실행 로그 (SICHPC 작업 출력 포함)
 logs/
