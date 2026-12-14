@@ -13,6 +13,9 @@ data/
 # 수업 실습 코드 (공개 여부 확인 전까지 제외)
 reference_code/
 
+# 외부 도구 (LUBM 데이터 생성기 등, 별도 저장소)
+tools/
+
 # 연구계획서 및 Resource 문서
 research_plan/
 resource/
